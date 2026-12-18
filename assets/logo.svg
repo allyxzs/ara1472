@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1472 logo">
+<rect width="240" height="240" rx="48" fill="#171106"/>
+<line x1="52" y1="0" x2="52" y2="240" stroke="#f87171" stroke-opacity="0.5" stroke-width="3"/>
+<g stroke="#fde68a" stroke-opacity="0.18"><line x1="0" y1="60" x2="240" y2="60"/><line x1="0" y1="120" x2="240" y2="120"/><line x1="0" y1="180" x2="240" y2="180"/></g>
+<polyline points="70,150 100,90 130,150 160,90 190,150 215,105" fill="none" stroke="#fde68a" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="#fff7dd" stroke="#b45309" stroke-width="3"><circle cx="70" cy="150" r="8"/><circle cx="100" cy="90" r="8"/><circle cx="130" cy="150" r="8"/><circle cx="160" cy="90" r="8"/><circle cx="190" cy="150" r="8"/></g>
+<path d="M196 34 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5 z" fill="#fde68a"/>
+</svg>
